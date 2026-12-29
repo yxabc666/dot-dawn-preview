@@ -1,0 +1,7 @@
+Dot 早报 · 晨际 / orbit-2
+原刊内容与引用保留各自出处。此版本为界面作品。
+Earth texture: NASA Earth Observatory, Black Marble (2016), using Suomi NPP VIIRS data.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+No NASA endorsement is implied. Orbital light paths are decorative.
+Water simulation adapted from Pavel Dobryakov's WebGL-Fluid-Simulation (MIT), see PavelDobryakov-MIT.txt.
+Illustrations: original AI-generated category artwork, for illustration only.
